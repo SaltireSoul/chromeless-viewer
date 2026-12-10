@@ -40,8 +40,8 @@ fn main() {
             } else {
                 // 4. Ultimate Fallback: Default values
                 Config {
-                    url: "https://copilot.microsoft.com/".to_string(),
-                    title: "Copilot".to_string(),
+                    url: "https://duck.ai/".to_string(),
+                    title: "Duck.ai".to_string(),
                     width: 1600,
                     height: 900,
                     x: 480,
@@ -54,7 +54,7 @@ fn main() {
         .setup(move |app| {
             // Parse URL safely to avoid potential runtime panics
             let target_url = config.url.parse().unwrap_or_else(|_| {
-                "https://copilot.microsoft.com/".parse().unwrap()
+                "https://duck.ai/".parse().unwrap()
             });
 
             WebviewWindowBuilder::new(app, "main", WebviewUrl::External(target_url))

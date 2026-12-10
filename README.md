@@ -57,8 +57,8 @@ chromeless-viewer.exe "https://example.com" "My App" 1200 800 100 100
 
 If neither `config.json` nor arguments are provided, the app launches with:
 
-- **URL**: `https://copilot.microsoft.com/`
-- **Title**: `Copilot`
+- **URL**: `https://duck.ai/`
+- **Title**: `Duck.ai`
 - **Size**: `1600x900`
 - **Position**: `x=480, y=253`
 
