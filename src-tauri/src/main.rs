@@ -64,7 +64,7 @@ fn main() {
                 .resizable(true)
                 .decorations(true)
                 .incognito(false)
-                .on_navigation(move |_url| true);
+                .on_navigation(move |_url| true)
                 .build()?;
             Ok(())
         })
