@@ -64,12 +64,6 @@ fn main() {
                 .resizable(true)
                 .decorations(true)
                 .incognito(false)
-                .on_new_window({
-                    move |url, _features| {
-                        println!("new window requested: {url}");
-                        NewWindowResponse::Allow
-                    }
-                })
                 .on_navigation(move |_url| true);
                 .build()?;
             Ok(())
